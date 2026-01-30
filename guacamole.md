@@ -4,6 +4,7 @@
 - 2 tsp salt
 - jalapeño
 - onion
+- (optional, if you like soap) cilantro to taste
 
 # Instructions:
 - cut and mash avocados
